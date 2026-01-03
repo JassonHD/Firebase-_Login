@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546199864978",
+    "project_id": "autentificacion-bbe0f",
+    "storage_bucket": "autentificacion-bbe0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546199864978:android:68ddb2fc58b652f236c84b",
+        "android_client_info": {
+          "package_name": "com.example.loginfirebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIgwmmjuX3-GtAESm5Go4wfywAeQmGDiA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
